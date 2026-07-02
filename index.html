@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hypercharge — AI employees for your business</title>
+<meta name="description" content="AI superpowers for your business. 10x your output with a team of AI employees that never sleep. We build it, we run it, you get the outcome.">
+<meta property="og:title" content="Hypercharge — AI employees for your business">
+<meta property="og:description" content="A hire, not a tool. We build it and run it for you. Cut the busywork. Hypercharge the rest.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/hc-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  body{display:flex;flex-direction:column;min-height:100vh}
+  body>*{flex-shrink:0}
+  .home-head{padding:26px 0}
+  /* hero */
+  .home-main{position:relative;overflow:hidden;padding:72px 0 30px}
+  .home-main::before{content:"";position:absolute;left:18%;top:-180px;width:640px;height:640px;
+    background:radial-gradient(circle,rgba(247,176,32,.13),transparent 62%);pointer-events:none}
+  .home-main::after{content:"";position:absolute;right:8%;top:60px;width:560px;height:560px;
+    background:radial-gradient(circle,rgba(168,85,247,.14),transparent 62%);pointer-events:none}
+  .hero-center{text-align:center;position:relative;z-index:2;padding:20px 0 46px}
+  .hero-center h1{font-size:clamp(2.5rem,7vw,4.8rem);font-weight:700;max-width:18ch;margin:0 auto;line-height:1.06}
+  .hero-center h1 .zap{color:var(--amber)}
+  .hero-center .sub{font-size:clamp(1.08rem,2.2vw,1.4rem);color:var(--text-mid);max-width:46ch;margin:26px auto 0;font-weight:500;line-height:1.5}
+  .hero-center .cta{margin-top:40px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .hero-center .micro{margin-top:20px}
+  /* product peek */
+  .product-preview{position:relative;z-index:2;padding:40px 0 40px;text-align:center}
+  .pp-title{font-size:clamp(1.6rem,3.4vw,2.4rem);font-weight:700;max-width:22ch;margin:12px auto 0}
+  .pp-sub{color:var(--text-mid);max-width:54ch;margin:14px auto 0;font-size:clamp(1rem,2vw,1.12rem)}
+  .pp-frame{margin:42px auto 0;max-width:1040px;background:#0d0b1c;border:1px solid var(--border);
+    border-radius:14px;overflow:hidden;position:relative;
+    box-shadow:0 30px 90px -30px rgba(0,0,0,.75),0 0 80px -30px rgba(168,85,247,.35)}
+  .pp-bar{display:flex;gap:8px;padding:13px 16px;background:#151330;border-bottom:1px solid var(--border)}
+  .pp-bar span{width:11px;height:11px;border-radius:50%;background:#37344e}
+  .pp-bar span:first-child{background:var(--amber)}
+  .pp-bar span:nth-child(2){background:var(--purple)}
+  .pp-frame img{display:block;width:100%;height:auto}
+  /* pillars */
+  .pillars{padding:64px 0 40px}
+  .pillars .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:38px}
+  .pillar{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:26px 24px;text-align:left}
+  .pillar h3{margin:0 0 8px;font-size:1.08rem}
+  .pillar h3 .tick{color:var(--amber);margin-right:8px}
+  .pillar p{margin:0;color:var(--text-mid);font-size:.95rem;line-height:1.55}
+  .pillars-head{text-align:center}
+  /* how */
+  .how{padding:56px 0 30px;text-align:center}
+  .how ol{list-style:none;counter-reset:step;padding:0;max-width:680px;margin:36px auto 0;text-align:left}
+  .how li{counter-increment:step;position:relative;padding:0 0 26px 62px;color:var(--text-mid)}
+  .how li strong{color:var(--text)}
+  .how li::before{content:counter(step);position:absolute;left:0;top:-2px;width:40px;height:40px;
+    display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:700;
+    background:linear-gradient(135deg,rgba(247,176,32,.16),rgba(168,85,247,.16));
+    border:1px solid var(--border);border-radius:10px;color:var(--amber)}
+  /* final cta */
+  .final{padding:70px 0 90px;text-align:center;position:relative;overflow:hidden}
+  .final::before{content:"";position:absolute;left:50%;bottom:-320px;transform:translateX(-50%);
+    width:820px;height:620px;background:radial-gradient(ellipse,rgba(247,176,32,.12),transparent 60%);pointer-events:none}
+  .final h2{font-size:clamp(1.8rem,4vw,2.8rem);max-width:20ch;margin:0 auto;position:relative;z-index:2}
+  .final .cta{margin-top:34px;position:relative;z-index:2}
+  .home-foot{padding:26px 0;color:var(--mist);font-size:.88rem;text-align:center;border-top:1px solid var(--border)}
+</style>
+</head>
+<body>
+
+<header class="home-head">
+  <div class="wrap nav">
+    <a class="logo" href="#">
+      <svg width="46" height="30" viewBox="0 0 646 424"><path d="M193 0 L146 45 L146 328 L74 328 L5 413 L196 413 L234 374 L234 252 L366 252 L366 169 L234 169 L234 47 Z" fill="#F5A623"/><path d="M414 12 L370 55 L370 113 L450 171 L450 86 L570 86 L633 12 Z" fill="#FFFFFF"/><path d="M370 164 L370 377 L404 411 L584 411 L614 371 L614 355 L628 355 L628 334 L452 334 L452 230 Z" fill="#FFFFFF"/></svg>
+      <span class="name">Hypercharge</span>
+    </a>
+    <button class="btn ghost js-qualify" style="padding:11px 22px;font-size:.95rem">Get started</button>
+  </div>
+</header>
+
+<main class="home-main">
+  <div class="wrap hero-center">
+    <h1>AI superpowers for your business<span class="zap">.</span></h1>
+    <p class="sub">10x your output with your own team of AI employees that never sleep and always deliver.</p>
+    <div class="cta">
+      <button class="btn js-qualify">Get started today &rarr;</button>
+    </div>
+    <p class="micro">A hire, not a tool. We build it. We run it. You get the outcome.</p>
+  </div>
+</main>
+
+<section class="product-preview">
+  <div class="wrap">
+    <p class="eyebrow">Hypercharge Command</p>
+    <h2 class="pp-title">One screen. Every AI employee reporting to you.</h2>
+    <p class="pp-sub">Wake up to work already done. Review what your AI team prepped overnight, approve it in one click, and watch the business run &mdash; all from a single command deck.</p>
+    <figure class="pp-frame">
+      <div class="pp-bar"><span></span><span></span><span></span></div>
+      <img src="assets/hyper-command-deck.png" alt="Hypercharge Command — your AI employees prepping decisions, pipeline and financials for one-click approval" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<section class="pillars">
+  <div class="wrap">
+    <div class="pillars-head">
+      <p class="eyebrow">Why it works</p>
+      <h2 class="pp-title">Cut the busywork. Hypercharge the rest.</h2>
+    </div>
+    <div class="grid">
+      <div class="pillar">
+        <h3><span class="tick">&#9889;</span>A hire, not a tool</h3>
+        <p>You don't learn it or run it. We build it, run it, and maintain it. It just works &mdash; around the clock.</p>
+      </div>
+      <div class="pillar">
+        <h3><span class="tick">&#9889;</span>Outcomes, not features</h3>
+        <p>Hours reclaimed, work off your plate, money made. You get the result &mdash; not a dashboard to babysit.</p>
+      </div>
+      <div class="pillar">
+        <h3><span class="tick">&#9889;</span>Disciplined by design</h3>
+        <p>Human-in-the-loop. Nothing goes out without your sign-off. Your data stays yours. No runaway automation.</p>
+      </div>
+      <div class="pillar">
+        <h3><span class="tick">&#9889;</span>Flat fee, no friction</h3>
+        <p>One monthly price, unlimited use. Month-to-month, no lock-in, cancel anytime. We earn it every month.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h2 class="pp-title">Live within a week.</h2>
+    <ol>
+      <li><strong>We map your biggest time-sinks.</strong> A free 20-minute workflow audit finds the 1&ndash;3 jobs eating your most expensive hours.</li>
+      <li><strong>We build your AI employee.</strong> Done for you or done with you &mdash; built to own those jobs end-to-end, with you in the loop.</li>
+      <li><strong>We run and maintain it.</strong> Monitoring, changes and upkeep included. You approve the work from one command deck.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Your team does what they're great at. Your AI employee does the rest.</h2>
+    <div class="cta">
+      <button class="btn js-qualify">Get started today &rarr;</button>
+    </div>
+  </div>
+</section>
+
+<footer class="home-foot">
+  <div class="wrap">&copy; <span id="yr"></span> Hypercharge &middot; We build it. We run it. You get the outcome.</div>
+</footer>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script src="qualify.js"></script>
+</body>
+</html>
