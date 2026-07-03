@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hypercharge — an AI team for your recruitment desk</title>
+<meta name="description" content="An AI team that sources, screens and books candidates around the clock, so your recruiters spend the day closing placements. We build it and run it for you.">
+<link rel="icon" href="../assets/hc-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body{display:flex;flex-direction:column;min-height:100vh}
+  body>*{flex-shrink:0}
+  .home-head{padding:24px 0}
+  .vhero{position:relative;overflow:hidden;padding:64px 0 46px;text-align:center}
+  .vhero::before{content:"";position:absolute;left:20%;top:-200px;width:620px;height:620px;
+    background:radial-gradient(circle,rgba(247,176,32,.12),transparent 62%);pointer-events:none}
+  .vhero::after{content:"";position:absolute;right:4%;top:60px;width:520px;height:520px;
+    background:radial-gradient(circle,rgba(168,85,247,.13),transparent 62%);pointer-events:none}
+  .vhero h1{font-size:clamp(2.2rem,5.4vw,3.7rem);font-weight:700;max-width:22ch;margin:14px auto 0;line-height:1.1;position:relative;z-index:2}
+  .vhero h1 .hl{color:var(--amber)}
+  .vhero .sub{font-size:clamp(1.05rem,1.9vw,1.25rem);color:var(--text-mid);max-width:52ch;margin:22px auto 0;font-weight:500;line-height:1.55;position:relative;z-index:2}
+  .vhero .cta{margin-top:32px;position:relative;z-index:2}
+  .vhero .micro{margin-top:18px;position:relative;z-index:2}
+  .pains{padding:50px 0 20px}
+  .pain-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;max-width:960px;margin:36px auto 0}
+  .pain{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:24px;text-align:left}
+  .pain .big{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.4rem;color:var(--amber)}
+  .pain p{margin:8px 0 0;color:var(--text-mid);font-size:.95rem;line-height:1.55}
+  .jobs{padding:50px 0 20px}
+  .job-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;max-width:1000px;margin:36px auto 0}
+  .job{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:26px;text-align:left}
+  .job .num{font-family:'Space Grotesk',sans-serif;font-weight:700;color:var(--purple);font-size:.9rem}
+  .job h3{margin:8px 0 8px;font-size:1.08rem}
+  .job p{margin:0;color:var(--text-mid);font-size:.95rem;line-height:1.55}
+  .center{text-align:center}
+  .pp-title{font-size:clamp(1.5rem,3.2vw,2.3rem);font-weight:700;max-width:26ch;margin:12px auto 0}
+  .pp-sub{color:var(--text-mid);max-width:56ch;margin:14px auto 0;font-size:clamp(1rem,2vw,1.1rem)}
+  .command{padding:56px 0 24px}
+  .command .grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;max-width:1000px;margin:34px auto 0}
+  .pillar{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:22px;text-align:left}
+  .pillar h3{margin:0 0 8px;font-size:1rem}
+  .pillar h3 .tick{color:var(--amber);margin-right:8px}
+  .pillar p{margin:0;color:var(--text-mid);font-size:.92rem;line-height:1.5}
+  .final{padding:60px 0 84px;text-align:center;position:relative;overflow:hidden}
+  .final h2{font-size:clamp(1.7rem,3.8vw,2.5rem);max-width:24ch;margin:0 auto}
+  .final .cta{margin-top:32px}
+  .home-foot{padding:26px 0;color:var(--mist);font-size:.88rem;text-align:center;border-top:1px solid var(--border)}
+</style>
+</head>
+<body>
+<header class="home-head">
+  <div class="wrap nav">
+    <a class="logo" href="../index.html">
+      <svg width="46" height="30" viewBox="0 0 646 424"><path d="M193 0 L146 45 L146 328 L74 328 L5 413 L196 413 L234 374 L234 252 L366 252 L366 169 L234 169 L234 47 Z" fill="#F5A623"/><path d="M414 12 L370 55 L370 113 L450 171 L450 86 L570 86 L633 12 Z" fill="#FFFFFF"/><path d="M370 164 L370 377 L404 411 L584 411 L614 371 L614 355 L628 355 L628 334 L452 334 L452 230 Z" fill="#FFFFFF"/></svg>
+      <span class="name">Hypercharge</span>
+    </a>
+    <button class="btn ghost js-qualify" style="padding:11px 22px;font-size:.95rem">Book my free audit</button>
+  </div>
+</header>
+
+<main class="vhero">
+  <div class="wrap">
+    <p class="eyebrow">For recruitment &amp; staffing agencies</p>
+    <h1>Your recruiters close. <span class="hl">Your AI team does the rest.</span></h1>
+    <p class="sub">Sourcing, screening, chasing and scheduling around the clock, so your team spends the day placing candidates instead of digging through CVs.</p>
+    <div class="cta"><button class="btn js-qualify">Book my free 20-minute audit &rarr;</button></div>
+    <p class="micro">A hire, not a tool. We build it. We run it. You stay in command.</p>
+  </div>
+</main>
+
+<section class="pains">
+  <div class="wrap center">
+    <p class="eyebrow">The bottleneck</p>
+    <h2 class="pp-title">Your best recruiters spend half their week not recruiting.</h2>
+    <div class="pain-grid">
+      <div class="pain"><div class="big">Half the week</div><p>Gone to sourcing and screening before a single conversation that actually places someone.</p></div><div class="pain"><div class="big">Speed wins</div><p>First to a quality shortlist wins the placement. Manual sourcing makes you last.</p></div><div class="pain"><div class="big">Every admin hour</div><p>Is an hour off the desk that bills. The maths never forgives it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="jobs">
+  <div class="wrap center">
+    <p class="eyebrow">The hire</p>
+    <h2 class="pp-title">Meet your AI recruiting team.</h2>
+    <p class="pp-sub">Not software you log into and learn. A team we build and run for you, working overnight so you wake up to work already done.</p>
+    <div class="job-grid">
+      <div class="job"><div class="num">01</div><h3>Sources &amp; shortlists</h3><p>Takes a live job spec, searches your database and public sources, and returns a ranked shortlist with a one-line reason each candidate fits. Half a day of searching, done in minutes.</p></div><div class="job"><div class="num">02</div><h3>Screens &amp; reaches out</h3><p>Drafts personalised candidate messages in your recruiter's voice and runs structured screening. Your recruiter approves every send and gets a clean candidate card back.</p></div><div class="job"><div class="num">03</div><h3>Keeps the pipeline clean</h3><p>Books interviews, sends reminders, chases missing documents, and delivers an end-of-day summary. Nothing falls through the cracks.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="command">
+  <div class="wrap center">
+    <p class="eyebrow">You stay in command</p>
+    <h2 class="pp-title">Fast like a machine. Careful like it is your name on the door.</h2>
+    <div class="grid4">
+      <div class="pillar"><h3><span class="tick">&#9889;</span>Your say-so, always</h3><p>Nothing reaches your candidates or clients without your approval. Your AI team preps, you approve in one click.</p></div>
+      <div class="pillar"><h3><span class="tick">&#9889;</span>Trust at your pace</h3><p>Your AI team earns more freedom only as you approve its work. It starts careful and stays careful.</p></div>
+      <div class="pillar"><h3><span class="tick">&#9889;</span>Nothing in the dark</h3><p>See everything it did and why, any time. No mystery, no surprises.</p></div>
+      <div class="pillar"><h3><span class="tick">&#9889;</span>Your data stays yours</h3><p>It works on data you already hold, lawfully. Every outbound message is approved by a human.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>More placements. Fewer CV marathons. Your own AI recruiting team.</h2>
+    <div class="cta"><button class="btn js-qualify">Book my free 20-minute audit &rarr;</button></div>
+    <p class="micro" style="margin-top:16px">Month-to-month. No lock-in. Live within a week.</p>
+  </div>
+</section>
+
+<footer class="home-foot">
+  <div class="wrap">&copy; <span id="yr"></span> Hypercharge &middot; We build it. We run it. You stay in command.</div>
+</footer>
+
+<script>document.getElementById("yr").textContent=new Date().getFullYear();window.HC_VERTICAL="Recruitment";</script>
+<script src="../qualify.js"></script>
+</body>
+</html>

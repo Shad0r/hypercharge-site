@@ -3,54 +3,50 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hypercharge — AI employees for your business</title>
-<meta name="description" content="AI superpowers for your business. 10x your output with a team of AI employees that never sleep. We build it, we run it, you get the outcome.">
-<meta property="og:title" content="Hypercharge — AI employees for your business">
-<meta property="og:description" content="A hire, not a tool. We build it and run it for you. Cut the busywork. Hypercharge the rest.">
+<title>Hypercharge — Unlock 10x with your own team of AI employees</title>
+<meta name="description" content="10x growth while working less each week. Hypercharge builds and runs your team of AI employees. Better insight, more control, and a business that scales without you doing everything.">
+<meta property="og:title" content="Hypercharge — Unlock 10x with your own team of AI employees">
+<meta property="og:description" content="10x growth while working less. We build it, we run it, you stay in command.">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/hc-mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <style>
   body{display:flex;flex-direction:column;min-height:100vh}
   body>*{flex-shrink:0}
-  .home-head{padding:26px 0}
-  /* hero */
-  .home-main{position:relative;overflow:hidden;padding:72px 0 30px}
-  .home-main::before{content:"";position:absolute;left:18%;top:-180px;width:640px;height:640px;
-    background:radial-gradient(circle,rgba(247,176,32,.13),transparent 62%);pointer-events:none}
-  .home-main::after{content:"";position:absolute;right:8%;top:60px;width:560px;height:560px;
-    background:radial-gradient(circle,rgba(168,85,247,.14),transparent 62%);pointer-events:none}
-  .hero-center{text-align:center;position:relative;z-index:2;padding:20px 0 46px}
-  .hero-center h1{font-size:clamp(2.5rem,7vw,4.8rem);font-weight:700;max-width:18ch;margin:0 auto;line-height:1.06}
-  .hero-center h1 .zap{color:var(--amber)}
-  .hero-center .sub{font-size:clamp(1.08rem,2.2vw,1.4rem);color:var(--text-mid);max-width:46ch;margin:26px auto 0;font-weight:500;line-height:1.5}
-  .hero-center .cta{margin-top:40px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-  .hero-center .micro{margin-top:20px}
-  /* product peek */
-  .product-preview{position:relative;z-index:2;padding:40px 0 40px;text-align:center}
-  .pp-title{font-size:clamp(1.6rem,3.4vw,2.4rem);font-weight:700;max-width:22ch;margin:12px auto 0}
-  .pp-sub{color:var(--text-mid);max-width:54ch;margin:14px auto 0;font-size:clamp(1rem,2vw,1.12rem)}
+  .home-head{padding:24px 0}
+  .home-main{position:relative;overflow:hidden;padding:46px 0 40px}
+  .home-main::before{content:"";position:absolute;left:6%;top:-200px;width:620px;height:620px;
+    background:radial-gradient(circle,rgba(247,176,32,.12),transparent 62%);pointer-events:none}
+  .home-main::after{content:"";position:absolute;right:-60px;top:80px;width:560px;height:560px;
+    background:radial-gradient(circle,rgba(168,85,247,.13),transparent 62%);pointer-events:none}
+  .hero-left{position:relative;z-index:2}
+  .hero-left h1{font-size:clamp(2.4rem,5.4vw,3.9rem);font-weight:700;margin:0;line-height:1.07}
+  .hero-left .sub{font-size:clamp(1.05rem,1.9vw,1.25rem);color:var(--text-mid);max-width:48ch;margin:22px 0 0;font-weight:500;line-height:1.55}
+  .hero-left .cta{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap}
+  .hero-left .micro{margin-top:18px}
+  .hero-right{position:relative;z-index:2}
+  .pp-title{font-size:clamp(1.6rem,3.4vw,2.4rem);font-weight:700;max-width:24ch;margin:12px auto 0}
+  .pp-sub{color:var(--text-mid);max-width:56ch;margin:14px auto 0;font-size:clamp(1rem,2vw,1.12rem)}
+  .product-preview{position:relative;z-index:2;padding:56px 0 40px;text-align:center}
   .pp-frame{margin:42px auto 0;max-width:1040px;background:#0d0b1c;border:1px solid var(--border);
-    border-radius:14px;overflow:hidden;position:relative;
-    box-shadow:0 30px 90px -30px rgba(0,0,0,.75),0 0 80px -30px rgba(168,85,247,.35)}
+    border-radius:14px;overflow:hidden;box-shadow:0 30px 90px -30px rgba(0,0,0,.75),0 0 80px -30px rgba(168,85,247,.35)}
   .pp-bar{display:flex;gap:8px;padding:13px 16px;background:#151330;border-bottom:1px solid var(--border)}
   .pp-bar span{width:11px;height:11px;border-radius:50%;background:#37344e}
   .pp-bar span:first-child{background:var(--amber)}
   .pp-bar span:nth-child(2){background:var(--purple)}
   .pp-frame img{display:block;width:100%;height:auto}
-  /* pillars */
-  .pillars{padding:64px 0 40px}
+  .pp-caption{color:var(--mist);font-size:.85rem;margin-top:16px}
+  .pillars{padding:56px 0 30px}
   .pillars .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:38px}
   .pillar{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:26px 24px;text-align:left}
-  .pillar h3{margin:0 0 8px;font-size:1.08rem}
+  .pillar h3{margin:0 0 8px;font-size:1.05rem}
   .pillar h3 .tick{color:var(--amber);margin-right:8px}
   .pillar p{margin:0;color:var(--text-mid);font-size:.95rem;line-height:1.55}
-  .pillars-head{text-align:center}
-  /* how */
-  .how{padding:56px 0 30px;text-align:center}
+  .center{text-align:center}
+  .how{padding:50px 0 24px;text-align:center}
   .how ol{list-style:none;counter-reset:step;padding:0;max-width:680px;margin:36px auto 0;text-align:left}
   .how li{counter-increment:step;position:relative;padding:0 0 26px 62px;color:var(--text-mid)}
   .how li strong{color:var(--text)}
@@ -58,11 +54,10 @@
     display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:700;
     background:linear-gradient(135deg,rgba(247,176,32,.16),rgba(168,85,247,.16));
     border:1px solid var(--border);border-radius:10px;color:var(--amber)}
-  /* final cta */
-  .final{padding:70px 0 90px;text-align:center;position:relative;overflow:hidden}
+  .final{padding:64px 0 90px;text-align:center;position:relative;overflow:hidden}
   .final::before{content:"";position:absolute;left:50%;bottom:-320px;transform:translateX(-50%);
     width:820px;height:620px;background:radial-gradient(ellipse,rgba(247,176,32,.12),transparent 60%);pointer-events:none}
-  .final h2{font-size:clamp(1.8rem,4vw,2.8rem);max-width:20ch;margin:0 auto;position:relative;z-index:2}
+  .final h2{font-size:clamp(1.8rem,4vw,2.7rem);max-width:22ch;margin:0 auto;position:relative;z-index:2}
   .final .cta{margin-top:34px;position:relative;z-index:2}
   .home-foot{padding:26px 0;color:var(--mist);font-size:.88rem;text-align:center;border-top:1px solid var(--border)}
 </style>
@@ -80,50 +75,122 @@
 </header>
 
 <main class="home-main">
-  <div class="wrap hero-center">
-    <h1>AI superpowers for your business<span class="zap">.</span></h1>
-    <p class="sub">10x your output with your own team of AI employees that never sleep and always deliver.</p>
-    <div class="cta">
-      <button class="btn js-qualify">Get started today &rarr;</button>
+  <div class="wrap hero-grid">
+    <div class="hero-left">
+      <h1>Unlock 10x<br><span class="rotor" id="rotor">Growth</span></h1>
+      <p class="sub">There is a hard ceiling on what one person can do in a day. Leads go cold waiting for a reply. Your best hours go to work that keeps the business running instead of growing it. Hypercharge gives you a team of AI employees that breaks that ceiling.</p>
+      <div class="cta">
+        <button class="btn js-qualify">Get started today &rarr;</button>
+      </div>
+      <p class="micro">10x the output, fewer hours. We build it. We run it. You stay in command.</p>
     </div>
-    <p class="micro">A hire, not a tool. We build it. We run it. You get the outcome.</p>
+    <div class="hero-right">
+      <div class="cmd-card">
+        <div class="cmd-head">
+          <svg width="26" height="17" viewBox="0 0 646 424"><path d="M193 0 L146 45 L146 328 L74 328 L5 413 L196 413 L234 374 L234 252 L366 252 L366 169 L234 169 L234 47 Z" fill="#F5A623"/><path d="M414 12 L370 55 L370 113 L450 171 L450 86 L570 86 L633 12 Z" fill="#FFFFFF"/><path d="M370 164 L370 377 L404 411 L584 411 L614 371 L614 355 L628 355 L628 334 L452 334 L452 230 Z" fill="#FFFFFF"/></svg>
+          <span><b>HYPERCHARGE</b> COMMAND</span>
+          <span class="cmd-live"><i></i>3 AI EMPLOYEES WORKING</span>
+        </div>
+        <div class="cmd-body">
+          <div class="cmd-kpis">
+            <div class="cmd-kpi"><div class="v up">4 min</div><div class="l">Lead reply time</div></div>
+            <div class="cmd-kpi"><div class="v">14</div><div class="l">Tasks done overnight</div></div>
+            <div class="cmd-kpi"><div class="v up">&times;10</div><div class="l">Your capacity</div></div>
+          </div>
+          <div class="cmd-chart">
+            <span class="cl">Output since your AI team started</span>
+            <svg viewBox="0 0 420 120" style="display:block;width:100%;height:auto;margin-top:6px">
+              <defs>
+                <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#F7B020" stop-opacity=".45"/>
+                  <stop offset="1" stop-color="#F7B020" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path d="M0 104 L45 100 L90 96 L135 88 L180 84 L225 68 L270 56 L315 38 L360 24 L420 8 L420 120 L0 120 Z" fill="url(#g1)"/>
+              <path d="M0 104 L45 100 L90 96 L135 88 L180 84 L225 68 L270 56 L315 38 L360 24 L420 8" fill="none" stroke="#F7B020" stroke-width="2.5"/>
+              <path d="M0 106 L60 105 L120 103 L200 101 L300 99 L420 97" fill="none" stroke="#5d5678" stroke-width="1.6" stroke-dasharray="4 5"/>
+              <text x="330" y="112" fill="#8b8899" font-size="10" font-family="Inter">before</text>
+            </svg>
+          </div>
+        </div>
+        <div class="cmd-foot">One screen. Every AI employee reporting to you. <span class="ok">Nothing sent without your approval.</span></div>
+      </div>
+    </div>
   </div>
 </main>
+
+<section class="proof">
+  <div class="wrap">
+    <p class="quote"><span class="qm">&ldquo;</span>It's like hiring a team of specialists at the top of their game who never sleep and never take time off. The hardest part is keeping up with how fast the work comes back. What I get done in a week now is in a different category to before.<span class="qm">&rdquo;</span></p>
+    <p class="attr"><b>Neil Sisson</b> &middot; Founder, and client #0. Hypercharge runs on Hypercharge.</p>
+    <p class="founding">Founding client spots are open. Your results will be the next quote here, and we'll earn it.</p>
+  </div>
+</section>
+
+<section class="dayshift">
+  <div class="wrap">
+    <div class="center">
+      <p class="eyebrow">The bottleneck</p>
+      <h2 class="pp-title">The ceiling on your business is the hours in your day.</h2>
+      <p class="pp-sub">Not your market, not your product. Capacity. Here's what changes when you stop being the bottleneck.</p>
+    </div>
+    <div class="cols">
+      <div class="daycol">
+        <h3>Your Tuesday now</h3>
+        <div class="t"><span class="tm">07:30</span><span>Wake up to a full inbox. Triage before coffee.</span></div>
+        <div class="t"><span class="tm">10:00</span><span>That lead from yesterday? Already gone with a competitor who replied first.</span></div>
+        <div class="t"><span class="tm">13:00</span><span>Quotes, chasing documents, updating the pipeline. The business runs you.</span></div>
+        <div class="t"><span class="tm">17:00</span><span>The growth work gets pushed to tomorrow. Again.</span></div>
+        <div class="t"><span class="tm">21:00</span><span>Still answering emails.</span></div>
+      </div>
+      <div class="daycol after">
+        <h3>Your Tuesday, hypercharged</h3>
+        <div class="t"><span class="tm">07:30</span><span>Coffee. Your AI team worked overnight: 14 tasks done, 3 waiting for your one-click approval.</span></div>
+        <div class="t"><span class="tm">10:00</span><span>New lead replied to in 4 minutes. Call booked before your competitor opened the email.</span></div>
+        <div class="t"><span class="tm">13:00</span><span>You're on the work only you can do. The admin is already handled.</span></div>
+        <div class="t"><span class="tm">17:00</span><span>Growth work happened today. It happens every day now.</span></div>
+        <div class="t"><span class="tm">18:00</span><span>Done. Your AI team isn't.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="product-preview">
   <div class="wrap">
     <p class="eyebrow">Hypercharge Command</p>
     <h2 class="pp-title">One screen. Every AI employee reporting to you.</h2>
-    <p class="pp-sub">Wake up to work already done. Review what your AI team prepped overnight, approve it in one click, and watch the business run &mdash; all from a single command deck.</p>
+    <p class="pp-sub">Wake up to work already done. Review what your AI team prepped overnight, approve it in one click, and watch the business run.</p>
     <figure class="pp-frame">
       <div class="pp-bar"><span></span><span></span><span></span></div>
-      <img src="assets/hyper-command-deck.png" alt="Hypercharge Command — your AI employees prepping decisions, pipeline and financials for one-click approval" loading="lazy">
+      <img src="assets/hyper-command-deck.png" alt="Hypercharge Command, the screen where your AI employees report their work for one-click approval" loading="lazy">
     </figure>
+    <p class="pp-caption">Not a mockup made for this website. This is the screen we run our own business from, every morning.</p>
   </div>
 </section>
 
-<section class="pillars">
+<section class="command">
   <div class="wrap">
-    <div class="pillars-head">
-      <p class="eyebrow">Why it works</p>
-      <h2 class="pp-title">Cut the busywork. Hypercharge the rest.</h2>
+    <div class="center">
+      <p class="eyebrow">You stay in command</p>
+      <h2 class="pp-title">"So when does the AI empty my bank account?"</h2>
+      <p class="pp-sub">Never. That fear is exactly why we built Hypercharge the way we did. You get the speed of an AI team with none of the runaway-robot risk.</p>
     </div>
-    <div class="grid">
+    <div class="grid4">
       <div class="pillar">
-        <h3><span class="tick">&#9889;</span>A hire, not a tool</h3>
-        <p>You don't learn it or run it. We build it, run it, and maintain it. It just works &mdash; around the clock.</p>
+        <h3><span class="tick">&#9889;</span>Your say-so, always</h3>
+        <p>Nothing reaches your customers or your money without your approval. Your AI team preps the work; you approve it in one click.</p>
       </div>
       <div class="pillar">
-        <h3><span class="tick">&#9889;</span>Outcomes, not features</h3>
-        <p>Hours reclaimed, work off your plate, money made. You get the result &mdash; not a dashboard to babysit.</p>
+        <h3><span class="tick">&#9889;</span>Trust at your pace</h3>
+        <p>Your AI team earns more freedom only as you approve its work, one task at a time. It starts careful and stays careful until you decide otherwise.</p>
       </div>
       <div class="pillar">
-        <h3><span class="tick">&#9889;</span>Disciplined by design</h3>
-        <p>Human-in-the-loop. Nothing goes out without your sign-off. Your data stays yours. No runaway automation.</p>
+        <h3><span class="tick">&#9889;</span>Nothing happens in the dark</h3>
+        <p>You can see everything your AI team did and why, any time. No mystery, no surprises.</p>
       </div>
       <div class="pillar">
-        <h3><span class="tick">&#9889;</span>Flat fee, no friction</h3>
-        <p>One monthly price, unlimited use. Month-to-month, no lock-in, cancel anytime. We earn it every month.</p>
+        <h3><span class="tick">&#9889;</span>An off switch you own</h3>
+        <p>Change your mind about anything? One click pauses it. Your business, your rules, always.</p>
       </div>
     </div>
   </div>
@@ -134,16 +201,43 @@
     <p class="eyebrow">How it works</p>
     <h2 class="pp-title">Live within a week.</h2>
     <ol>
-      <li><strong>We map your biggest time-sinks.</strong> A free 20-minute workflow audit finds the 1&ndash;3 jobs eating your most expensive hours.</li>
-      <li><strong>We build your AI employee.</strong> Done for you or done with you &mdash; built to own those jobs end-to-end, with you in the loop.</li>
-      <li><strong>We run and maintain it.</strong> Monitoring, changes and upkeep included. You approve the work from one command deck.</li>
+      <li><strong>We find your bottleneck.</strong> A free 20-minute audit maps where your hours and your leads are leaking, and what they're costing you.</li>
+      <li><strong>We build your AI team.</strong> Done for you or done with you, built to own those jobs end to end and to work the way you work.</li>
+      <li><strong>We run it. You command it.</strong> Monitoring, changes and upkeep included. You approve the work from one screen and take back your week.</li>
     </ol>
+  </div>
+</section>
+
+<section class="pillars">
+  <div class="wrap">
+    <div class="center">
+      <p class="eyebrow">Why it works</p>
+      <h2 class="pp-title">Cut the busywork. Hypercharge the rest.</h2>
+    </div>
+    <div class="grid">
+      <div class="pillar">
+        <h3><span class="tick">&#9889;</span>A hire, not a tool</h3>
+        <p>You don't learn it or run it. We build it, run it, and maintain it. It just works, around the clock.</p>
+      </div>
+      <div class="pillar">
+        <h3><span class="tick">&#9889;</span>Built around you</h3>
+        <p>It learns how you work, how you sound, and what you'd approve. It multiplies your way of doing business, not somebody else's.</p>
+      </div>
+      <div class="pillar">
+        <h3><span class="tick">&#9889;</span>Better insight, more control</h3>
+        <p>Your numbers, your pipeline and your team's output on one screen, every morning. You'll know your business better than you ever have.</p>
+      </div>
+      <div class="pillar">
+        <h3><span class="tick">&#9889;</span>Flat fee, no friction</h3>
+        <p>One monthly price, unlimited use. Month-to-month, no lock-in, cancel anytime. We earn it every month.</p>
+      </div>
+    </div>
   </div>
 </section>
 
 <section class="final">
   <div class="wrap">
-    <h2>Your team does what they're great at. Your AI employee does the rest.</h2>
+    <h2>10x the output. Fewer hours. Your own team of AI employees.</h2>
     <div class="cta">
       <button class="btn js-qualify">Get started today &rarr;</button>
     </div>
@@ -151,10 +245,18 @@
 </section>
 
 <footer class="home-foot">
-  <div class="wrap">&copy; <span id="yr"></span> Hypercharge &middot; We build it. We run it. You get the outcome.</div>
+  <div class="wrap">&copy; <span id="yr"></span> Hypercharge &middot; We build it. We run it. You stay in command.</div>
 </footer>
 
-<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+(function(){
+  const words=['Growth','Productivity','Freedom'];
+  const el=document.getElementById('rotor');let i=0;
+  setInterval(()=>{el.style.opacity=0;setTimeout(()=>{i=(i+1)%words.length;el.textContent=words[i];el.style.opacity=1;},350);},3200);
+  el.style.transition='opacity .35s';
+})();
+</script>
 <script src="qualify.js"></script>
 </body>
 </html>
