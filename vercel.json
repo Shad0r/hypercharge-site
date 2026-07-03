@@ -24,15 +24,15 @@
   "rewrites": [
     {
       "source": "/recruiter",
-      "destination": "/verticals/recruiter.html"
+      "destination": "/verticals/recruiter"
     },
     {
       "source": "/accountant",
-      "destination": "/verticals/accountant.html"
+      "destination": "/verticals/accountant"
     },
     {
       "source": "/insurancebroker",
-      "destination": "/verticals/insurancebroker.html"
+      "destination": "/verticals/insurancebroker"
     }
   ]
 }
