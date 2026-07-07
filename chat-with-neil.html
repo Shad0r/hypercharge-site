@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chat with Neil — Hypercharge</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="icon" href="assets/hc-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  body{display:flex;flex-direction:column;min-height:100vh}
+  body>*{flex-shrink:0}
+  .home-head{padding:24px 0}
+  .book{flex:1;display:flex;align-items:center;position:relative;overflow:hidden;padding:40px 0 60px}
+  .book::before{content:"";position:absolute;left:15%;top:-180px;width:600px;height:600px;
+    background:radial-gradient(circle,rgba(247,176,32,.12),transparent 62%);pointer-events:none}
+  .book::after{content:"";position:absolute;right:5%;bottom:-200px;width:520px;height:520px;
+    background:radial-gradient(circle,rgba(168,85,247,.13),transparent 62%);pointer-events:none}
+  .book .inner{position:relative;z-index:2;max-width:640px;margin:0 auto;text-align:center}
+  .book h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:700;margin:0;line-height:1.1}
+  .book h1 .hl{color:var(--amber)}
+  .book .sub{font-size:clamp(1.05rem,1.9vw,1.2rem);color:var(--text-mid);margin:20px auto 0;line-height:1.6}
+  .book .cta{margin-top:36px}
+  .book .cta .btn{font-size:1.1rem;padding:18px 40px}
+  .expect{margin:44px auto 0;text-align:left;background:var(--panel);border:1px solid var(--border);
+    border-radius:14px;padding:24px 28px}
+  .expect h2{margin:0 0 12px;font-size:1rem}
+  .expect .row2{display:flex;gap:12px;padding:8px 0;font-size:.95rem;color:var(--text-mid);align-items:baseline}
+  .expect .row2 .n{color:var(--amber);font-family:'Space Grotesk',sans-serif;font-weight:700;min-width:22px}
+  .book .micro{margin-top:22px}
+  .home-foot{padding:26px 0;color:var(--mist);font-size:.88rem;text-align:center;border-top:1px solid var(--border)}
+</style>
+</head>
+<body>
+
+<header class="home-head">
+  <div class="wrap nav">
+    <a class="logo" href="index.html">
+      <svg width="46" height="30" viewBox="0 0 646 424"><path d="M193 0 L146 45 L146 328 L74 328 L5 413 L196 413 L234 374 L234 252 L366 252 L366 169 L234 169 L234 47 Z" fill="#F5A623"/><path d="M414 12 L370 55 L370 113 L450 171 L450 86 L570 86 L633 12 Z" fill="#FFFFFF"/><path d="M370 164 L370 377 L404 411 L584 411 L614 371 L614 355 L628 355 L628 334 L452 334 L452 230 Z" fill="#FFFFFF"/></svg>
+      <span class="name">Hypercharge</span>
+    </a>
+  </div>
+</header>
+
+<main class="book">
+  <div class="wrap">
+    <div class="inner">
+      <h1>Grab 20 minutes <span class="hl">with Neil.</span></h1>
+      <p class="sub">No pitch, no slides for the sake of slides. We'll look at where your week actually goes, put a number on what the busywork costs you, and I'll show you an AI employee doing that exact work, live.</p>
+      <div class="cta">
+        <a class="btn" href="https://calendar.proton.me/bookings#PvryPdnnTIuKnj9v08FVj9F-iwG8A6aU6VtI6MZYX_M=" target="_blank" rel="noopener">Pick a time &rarr;</a>
+      </div>
+      <div class="expect">
+        <h2>What to expect</h2>
+        <div class="row2"><span class="n">1</span><span>A few questions about where your hours go. Come as you are, no prep needed.</span></div>
+        <div class="row2"><span class="n">2</span><span>We do the maths together: hours &times; cost = what the bottleneck is really charging you.</span></div>
+        <div class="row2"><span class="n">3</span><span>A live look at an AI employee doing your kind of work. You leave with the number either way.</span></div>
+      </div>
+      <p class="micro">20 minutes &middot; video call &middot; you'll get the booking confirmation by email</p>
+    </div>
+  </div>
+</main>
+
+<footer class="home-foot">
+  <div class="wrap">&copy; <span id="yr"></span> Hypercharge &middot; Cut the busywork. Hypercharge the rest.</div>
+</footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>

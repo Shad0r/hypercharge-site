@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /chat-with-neil
+Disallow: /chat-with-neil.html
