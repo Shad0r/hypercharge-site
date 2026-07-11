@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 Disallow: /chat-with-neil
 Disallow: /chat-with-neil.html
+
+Sitemap: https://gethypercharge.com/sitemap.xml
