@@ -1,10 +1,10 @@
-/* Hypercharge — shared site chrome (header + footer).
-   SINGLE SOURCE OF TRUTH for the nav + footer. Edit here to update every page at once. */
+/* Hypercharge — shared site chrome (header + footer + cookie consent + analytics).
+   SINGLE SOURCE OF TRUTH. Edit here to update every page at once. */
 (function () {
   /* ---- Microsoft Clarity ----
-     Paste your Clarity project ID between the quotes to activate analytics site-wide.
-     Left blank on purpose so no tracking/cookies load until you opt in. */
-  var CLARITY_ID = "";
+     Paste your Clarity project ID between the quotes to activate analytics.
+     Clarity loads ONLY after the visitor accepts cookies (see consent banner below). */
+  var CLARITY_ID = "xl52cme5x7";
 
   var headerHTML =
   '<header class="site-head">' +
@@ -22,11 +22,62 @@
 
   var footerHTML =
   '<footer class="home-foot">' +
-    '<div class="wrap">' +
-      '<div class="foot-links"><a href="/articles">Articles</a> <span aria-hidden="true">&middot;</span> <a href="/privacy">Privacy Policy</a> <span aria-hidden="true">&middot;</span> <a href="/terms">Terms &amp; Conditions</a></div>' +
-      '<div class="foot-copy">&copy; <span id="yr"></span> Hypercharge &middot; Cut the busywork. Hypercharge the rest.</div>' +
+    '<div class="wrap foot-line">' +
+      '<a href="/">Home</a> <span aria-hidden="true">&middot;</span> ' +
+      '<a href="/articles">Articles</a> <span aria-hidden="true">&middot;</span> ' +
+      '<a href="/privacy">Privacy Policy</a> <span aria-hidden="true">&middot;</span> ' +
+      '<a href="/terms">Terms &amp; Conditions</a> <span aria-hidden="true">&middot;</span> ' +
+      '<a href="#" class="js-cookie-settings">Cookie settings</a> <span aria-hidden="true">&middot;</span> ' +
+      '&copy; <span id="yr"></span> Hypercharge <span aria-hidden="true">&middot;</span> Cut the busywork. Hypercharge the rest.' +
     '</div>' +
   '</footer>';
+
+  var consentHTML =
+  '<div class="cookie-bar" id="hcCookie" role="dialog" aria-label="Cookie consent" aria-live="polite">' +
+    '<p class="cookie-text">We use cookies to understand how the site is used and improve it, via Microsoft Clarity. You can accept or decline. See our <a href="/privacy">Privacy Policy</a>.</p>' +
+    '<div class="cookie-btns">' +
+      '<button class="btn ghost cookie-decline" type="button">Decline</button>' +
+      '<button class="btn cookie-accept" type="button">Accept</button>' +
+    '</div>' +
+  '</div>';
+
+  function loadClarity() {
+    if (!CLARITY_ID || window.__hcClarityLoaded) return;
+    window.__hcClarityLoaded = true;
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window,document,"clarity","script",CLARITY_ID);
+  }
+
+  function getConsent() { try { return localStorage.getItem('hc_consent'); } catch(e){ return null; } }
+  function setConsent(v) { try { localStorage.setItem('hc_consent', v); } catch(e){} }
+
+  function showBanner() {
+    if (document.getElementById('hcCookie')) return;
+    document.body.insertAdjacentHTML('beforeend', consentHTML);
+    var bar = document.getElementById('hcCookie');
+    bar.querySelector('.cookie-accept').addEventListener('click', function(){
+      setConsent('granted'); bar.remove(); loadClarity();
+    });
+    bar.querySelector('.cookie-decline').addEventListener('click', function(){
+      setConsent('denied'); bar.remove();
+    });
+  }
+
+  function initConsent() {
+    if (!CLARITY_ID) return;   // no analytics configured -> no cookies, no banner
+    var c = getConsent();
+    if (c === 'granted') { loadClarity(); }
+    else if (c === 'denied') { /* respect choice, load nothing */ }
+    else { showBanner(); }
+    // "Cookie settings" link re-opens the banner so choices can be changed
+    document.addEventListener('click', function(e){
+      var t = e.target.closest ? e.target.closest('.js-cookie-settings') : null;
+      if (t) { e.preventDefault(); try{ localStorage.removeItem('hc_consent'); }catch(_){}
+        var ex = document.getElementById('hcCookie'); if (ex) ex.remove(); showBanner(); }
+    });
+  }
 
   function inject() {
     var h = document.getElementById('hc-header');
@@ -35,17 +86,12 @@
     if (f) f.outerHTML = footerHTML;
     var yr = document.getElementById('yr');
     if (yr) yr.textContent = new Date().getFullYear();
+    initConsent();
   }
+
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', inject);
   } else {
     inject();
-  }
-
-  if (CLARITY_ID) {
-    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window,document,"clarity","script",CLARITY_ID);
   }
 })();

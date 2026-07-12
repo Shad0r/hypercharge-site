@@ -184,3 +184,19 @@ h1,h2,h3,.name{font-family:'Space Grotesk',sans-serif;letter-spacing:-.01em}
 .legal p,.legal li{color:var(--text-mid);line-height:1.7}
 .legal ul{padding-left:22px}
 .legal a{color:var(--amber-hi)}
+
+/* ---------- cookie consent banner ---------- */
+.cookie-bar{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:1120px;margin:0 auto;
+  background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:16px 20px;
+  display:flex;align-items:center;gap:18px;flex-wrap:wrap;
+  box-shadow:0 24px 70px -24px rgba(0,0,0,.8)}
+.cookie-bar .cookie-text{margin:0;color:var(--text-mid);font-size:.92rem;line-height:1.5;flex:1 1 320px}
+.cookie-bar .cookie-text a{color:var(--amber-hi)}
+.cookie-bar .cookie-btns{display:flex;gap:10px;margin-left:auto}
+.cookie-bar .btn{padding:11px 22px;font-size:.95rem}
+@media(max-width:520px){.cookie-bar{flex-direction:column;align-items:stretch}.cookie-bar .cookie-btns{margin-left:0}.cookie-bar .btn{flex:1}}
+
+/* ---------- footer (shared, one line) ---------- */
+.home-foot{padding:22px 0;color:var(--mist);font-size:.88rem;text-align:center;border-top:1px solid var(--border)}
+.home-foot .foot-line a{color:var(--text-mid);text-decoration:none}
+.home-foot .foot-line a:hover{color:var(--amber)}
