@@ -13,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script src="/assets/site.js" defer></script>
 <style>
   body{display:flex;flex-direction:column;min-height:100vh}
   body>*{flex-shrink:0}
@@ -64,15 +65,7 @@
 </head>
 <body>
 
-<header class="home-head">
-  <div class="wrap nav">
-    <a class="logo" href="#">
-      <svg width="46" height="30" viewBox="0 0 646 424"><path d="M193 0 L146 45 L146 328 L74 328 L5 413 L196 413 L234 374 L234 252 L366 252 L366 169 L234 169 L234 47 Z" fill="#F5A623"/><path d="M414 12 L370 55 L370 113 L450 171 L450 86 L570 86 L633 12 Z" fill="#FFFFFF"/><path d="M370 164 L370 377 L404 411 L584 411 L614 371 L614 355 L628 355 L628 334 L452 334 L452 230 Z" fill="#FFFFFF"/></svg>
-      <span class="name">Hypercharge</span>
-    </a>
-    <button class="btn ghost js-qualify" style="padding:11px 22px;font-size:.95rem">Get started</button>
-  </div>
-</header>
+<div id="hc-header"></div>
 
 <main class="home-main">
   <div class="wrap hero-grid">
@@ -242,12 +235,9 @@
   </div>
 </section>
 
-<footer class="home-foot">
-  <div class="wrap">&copy; <span id="yr"></span> Hypercharge &middot; Cut the busywork. Hypercharge the rest.</div>
-</footer>
+<div id="hc-footer"></div>
 
 <script>
-document.getElementById('yr').textContent=new Date().getFullYear();
 (function(){
   const words=['Growth','Success','Productivity','Freedom'];
   const el=document.getElementById('rotor');let i=0;

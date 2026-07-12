@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Happens When an AI Agent Makes a Mistake? Guardrails</title>
+<meta name="description" content="What happens when an AI agent makes a mistake? A failure taxonomy, wrong fact, wrong action, wrong tone, with the guardrail for each, plus the plain answer on liability.">
+<link rel="canonical" href="https://gethypercharge.com/articles/ai-agent-mistakes-guardrails">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What Happens When an AI Agent Makes a Mistake? Guardrails">
+<meta property="og:description" content="What happens when an AI agent makes a mistake? A failure taxonomy, wrong fact, wrong action, wrong tone, with the guardrail for each, plus the plain answer on liability.">
+<meta property="og:image" content="https://gethypercharge.com/assets/articles/ai-agent-mistakes-guardrails.jpg">
+<meta property="og:url" content="https://gethypercharge.com/articles/ai-agent-mistakes-guardrails">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/hc-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<script src="/assets/site.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "What Happens When an AI Agent Makes a Mistake? Guardrails That Work", "description": "What happens when an AI agent makes a mistake? A failure taxonomy, wrong fact, wrong action, wrong tone, with the guardrail for each, plus the plain answer on liability.", "image": "https://gethypercharge.com/assets/articles/ai-agent-mistakes-guardrails.jpg", "datePublished": "2026-07-11", "dateModified": "2026-07-11", "author": {"@type": "Person", "name": "Neil Sisson"}, "publisher": {"@type": "Organization", "name": "Hypercharge", "logo": {"@type": "ImageObject", "url": "https://gethypercharge.com/assets/hc-mark.svg"}}, "mainEntityOfPage": "https://gethypercharge.com/articles/ai-agent-mistakes-guardrails"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What happens when an AI agent makes a mistake?", "acceptedAnswer": {"@type": "Answer", "text": "In a well-built system, guardrails catch it as a rejected draft or blocked action before it reaches anyone. The mistake becomes a non-event."}}, {"@type": "Question", "name": "How do I stop AI hallucinations in business?", "acceptedAnswer": {"@type": "Answer", "text": "Contain them rather than eliminate them: keep humans approving factual customer-facing output, have agents cite sources, and use them where errors are cheap and catchable."}}, {"@type": "Question", "name": "Who is liable if an AI agent makes an error?", "acceptedAnswer": {"@type": "Answer", "text": "You are, as the business sending the output. The AI doesn't absorb liability, which is why you design with human approval, logging, and safe permissions."}}, {"@type": "Question", "name": "What guardrails should every agent have?", "acceptedAnswer": {"@type": "Answer", "text": "Approval queues, spend limits, scoped access, no destructive permissions, and full logging. Layered, they make most mistakes harmless."}}]}</script>
+<style>body{display:flex;flex-direction:column;min-height:100vh}body>*{flex-shrink:0}main{flex:1 0 auto}</style>
+</head>
+<body>
+<div id="hc-header"></div>
+<main>
+  <div class="article-head">
+    <p class="eyebrow">Trust &amp; Safety</p>
+    <h1>What Happens When an AI Agent Makes a Mistake? Guardrails That Work</h1>
+    <div class="art-meta"><span>Hypercharge Neil</span><span class="dot">&middot;</span><span>3 min read</span><span class="dot">&middot;</span><span>Updated 2026-07-11</span></div>
+  </div>
+  <figure class="article-hero"><img src="/assets/articles/ai-agent-mistakes-guardrails.jpg" alt="What Happens When an AI Agent Makes a Mistake? Guardrails That Work" width="1600" height="900"></figure>
+  <div class="article-body">
+<p>When an AI agent makes a mistake in a well-built system, nothing bad reaches the outside world, because the guardrails catch it first. The mistake shows up as a rejected draft, a blocked action, or a flag for review, not as an angry customer. Agents do make mistakes; the question that matters is what happens next. The answer is entirely about the guardrails you put around them.</p>
+<p>There are three kinds of mistake, and a specific guardrail for each.</p>
+<h2>The three kinds of agent mistake</h2>
+<p><strong>Wrong fact.</strong> The agent states something untrue with confidence, the classic "hallucination." <strong>Guardrail:</strong> keep humans approving anything factual that goes to a customer, and have agents cite sources so claims are checkable. A wrong fact caught in a draft is a non-event.</p>
+<p><strong>Wrong action.</strong> The agent does something it shouldn't, sends the wrong thing, updates the wrong record. <strong>Guardrail:</strong> scoped permissions and approval queues. If the agent physically can't take the destructive action, and routine actions are drafted for approval, a wrong action becomes a rejected suggestion.</p>
+<p><strong>Wrong tone.</strong> The output is accurate but off, too blunt, too casual, off-brand. <strong>Guardrail:</strong> voice capture up front and human review on customer-facing messages. Tone slips get caught in the same approval step as everything else.</p>
+<h2>The guardrails that actually work</h2>
+<p>Five, layered.</p>
+<p><strong>Approval queues.</strong> Anything customer-facing waits for a human yes. The single most important guardrail.</p>
+<p><strong>Spend limits.</strong> Agents never move money freely; financial actions are capped or blocked entirely.</p>
+<p><strong>Scoped access.</strong> Agents reach only the specific tools and data a task needs, so the blast radius of any error is small.</p>
+<p><strong>No destructive permissions.</strong> Deleting and bulk-changing are never granted, so those mistakes are impossible by design.</p>
+<p><strong>Logging.</strong> Every action is recorded, so if something does go wrong you can see exactly what happened and fix the cause, not just the symptom.</p>
+<h2>How do I stop AI hallucinations in my business?</h2>
+<p>You don't eliminate them entirely, you contain them. Keep a human approving factual, customer-facing output. Ask agents to cite sources. Use them for tasks where errors are cheap and catchable rather than high-stakes and irreversible. Contained, the occasional wrong fact is a caught draft. Uncontained, it's an embarrassing email. The difference is the guardrail, not the AI.</p>
+<h2>The liability question, plainly</h2>
+<p>Here's the part people dance around. If your business sends something, you're accountable for it, whether a human or an agent drafted it. The AI doesn't absorb the liability. That's not a reason to avoid agents; it's the reason to design for it. Keep humans approving what matters, log everything, and grant only safe permissions. You stay accountable, so you build a system where accountability is easy to honour.</p>
+  </div>
+  <div class="cta-band"><div class="cta-inner">
+    <div class="k">&#9889; Hypercharge</div>
+    <h3>Guardrails from day one.</h3>
+    <p>Approval queues, spend limits, scoped access, mistakes stay harmless. See how we build it. Free audit.</p>
+    <button class="btn js-qualify">Book my free audit &rarr;</button>
+  </div></div>
+  <section class="faq"><h2>Frequently asked questions</h2><div class="qa"><h3>What happens when an AI agent makes a mistake?</h3><p>In a well-built system, guardrails catch it as a rejected draft or blocked action before it reaches anyone. The mistake becomes a non-event.</p></div>
+<div class="qa"><h3>How do I stop AI hallucinations in business?</h3><p>Contain them rather than eliminate them: keep humans approving factual customer-facing output, have agents cite sources, and use them where errors are cheap and catchable.</p></div>
+<div class="qa"><h3>Who is liable if an AI agent makes an error?</h3><p>You are, as the business sending the output. The AI doesn&#x27;t absorb liability, which is why you design with human approval, logging, and safe permissions.</p></div>
+<div class="qa"><h3>What guardrails should every agent have?</h3><p>Approval queues, spend limits, scoped access, no destructive permissions, and full logging. Layered, they make most mistakes harmless.</p></div>
+</section>
+  <div class="article-foot"><a href="/articles">&larr; All articles</a></div>
+</main>
+<div id="hc-footer"></div>
+<script src="/qualify.js"></script>
+</body>
+</html>
