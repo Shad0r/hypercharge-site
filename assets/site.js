@@ -1,8 +1,11 @@
 /* Hypercharge — shared site chrome (header + footer).
-   SINGLE SOURCE OF TRUTH for the nav. Edit here to update every page at once.
-   Pages include: <script src="/assets/site.js" defer></script> in <head>,
-   and place <div id="hc-header"></div> / <div id="hc-footer"></div> where they go. */
+   SINGLE SOURCE OF TRUTH for the nav + footer. Edit here to update every page at once. */
 (function () {
+  /* ---- Microsoft Clarity ----
+     Paste your Clarity project ID between the quotes to activate analytics site-wide.
+     Left blank on purpose so no tracking/cookies load until you opt in. */
+  var CLARITY_ID = "";
+
   var headerHTML =
   '<header class="site-head">' +
     '<div class="wrap nav">' +
@@ -19,7 +22,10 @@
 
   var footerHTML =
   '<footer class="home-foot">' +
-    '<div class="wrap">&copy; <span id="yr"></span> Hypercharge &middot; Cut the busywork. Hypercharge the rest.</div>' +
+    '<div class="wrap">' +
+      '<div class="foot-links"><a href="/articles">Articles</a> <span aria-hidden="true">&middot;</span> <a href="/privacy">Privacy Policy</a> <span aria-hidden="true">&middot;</span> <a href="/terms">Terms &amp; Conditions</a></div>' +
+      '<div class="foot-copy">&copy; <span id="yr"></span> Hypercharge &middot; Cut the busywork. Hypercharge the rest.</div>' +
+    '</div>' +
   '</footer>';
 
   function inject() {
@@ -34,5 +40,12 @@
     document.addEventListener('DOMContentLoaded', inject);
   } else {
     inject();
+  }
+
+  if (CLARITY_ID) {
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window,document,"clarity","script",CLARITY_ID);
   }
 })();
