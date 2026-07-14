@@ -221,3 +221,8 @@ h1,h2,h3,.name{font-family:'Space Grotesk',sans-serif;letter-spacing:-.01em}
 .article-body .key-takeaways h2{margin:0 0 10px;font-size:1.05rem}
 .article-body .key-takeaways ul{margin:0;padding-left:20px}
 .article-body .key-takeaways li{margin:0 0 6px}
+
+/* author photo + about photo */
+img.author-avatar{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:center top;flex:0 0 auto;display:block}
+.about-photo{width:200px;height:auto;border-radius:14px;border:1px solid var(--border);float:right;margin:2px 0 16px 22px}
+@media(max-width:520px){.about-photo{float:none;display:block;margin:0 0 18px}}
