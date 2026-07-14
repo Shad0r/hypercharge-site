@@ -215,3 +215,9 @@ h1,h2,h3,.name{font-family:'Space Grotesk',sans-serif;letter-spacing:-.01em}
 .related{max-width:1120px;margin:40px auto 0;padding:0 24px}
 .related h2{font-size:1.3rem;margin:0 0 16px}
 .related .card h3{margin:8px 0 0}
+
+/* article TL;DR / key takeaways */
+.article-body .key-takeaways{background:var(--panel);border:1px solid var(--border);border-left:3px solid var(--amber);border-radius:12px;padding:16px 22px;margin:0 0 26px}
+.article-body .key-takeaways h2{margin:0 0 10px;font-size:1.05rem}
+.article-body .key-takeaways ul{margin:0;padding-left:20px}
+.article-body .key-takeaways li{margin:0 0 6px}
