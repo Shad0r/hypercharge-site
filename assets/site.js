@@ -25,6 +25,8 @@
     '<div class="wrap foot-line">' +
       '<a href="/">Home</a> <span aria-hidden="true">&middot;</span> ' +
       '<a href="/articles">Articles</a> <span aria-hidden="true">&middot;</span> ' +
+      '<a href="/about">About</a> <span aria-hidden="true">&middot;</span> ' +
+      '<a href="/glossary">Glossary</a> <span aria-hidden="true">&middot;</span> ' +
       '<a href="/privacy">Privacy Policy</a> <span aria-hidden="true">&middot;</span> ' +
       '<a href="/terms">Terms &amp; Conditions</a> <span aria-hidden="true">&middot;</span> ' +
       '<a href="#" class="js-cookie-settings">Cookie settings</a> <span aria-hidden="true">&middot;</span> ' +
